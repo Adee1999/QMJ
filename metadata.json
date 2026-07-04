@@ -1,0 +1,6 @@
+{
+  "name": "ҚМЖ Конструкторы",
+  "description": "Қазақстанның ұлттық білім беру стандартына сай қысқа мерзімді сабақ жоспарларын жасау және өңдеу құралы",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
